@@ -17,6 +17,8 @@ A2) List of Classes
 
 **Section B: JavaDoc URL**
 
+[https://vly03.github.io/Ly_AddressBook/](https://vly03.github.io/Ly_AddressBook/)
+
 **Section C: UML/Design**
 
 ![](https://raw.githubusercontent.com/Vly03/Ly_AddressBook/master/umldiagram.png)
