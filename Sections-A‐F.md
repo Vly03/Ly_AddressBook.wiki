@@ -19,6 +19,8 @@ A2) List of Classes
 
 **Section C: UML/Design**
 
+![](https://raw.githubusercontent.com/Vly03/Ly_AddressBook/master/umldiagram.png)
+
 **Section D: Working Screenshots**
 
 **Section E: Commit Hisotry**
