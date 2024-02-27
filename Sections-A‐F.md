@@ -25,6 +25,11 @@ List: O(n log n) - The Java Collections.sort() method runs in O(n log n) as it u
 
 **Section D: Working Screenshots**
 
+D1) 
+![](https://media.discordapp.net/attachments/1211980661154512926/1211980684542091284/a1.png?ex=65f02bf8&is=65ddb6f8&hm=995bf8d6dfa2890f4012cc51568a78e575863931c677ec8651d8d12bac41b8d9&=&format=webp&quality=lossless&width=1920&height=813)
+![](https://media.discordapp.net/attachments/1211980661154512926/1211980701285621810/a2.png?ex=65f02bfc&is=65ddb6fc&hm=00c068a17314bdd6aefcec4efd89f56901e8731bfaf4f4139cd06dbb54e4ceae&=&format=webp&quality=lossless&width=1080&height=898)
+![](https://media.discordapp.net/attachments/1211980661154512926/1211980717232492584/a3.png?ex=65f02c00&is=65ddb700&hm=e644b92fbcc60cdd3b8f077bf8ce0a450b286351493bcb8569900b2e792fd387&=&format=webp&quality=lossless&width=1148&height=898)
+
 **Section E: Commit Hisotry**
 
 **Section F: Demonstrate Project**
