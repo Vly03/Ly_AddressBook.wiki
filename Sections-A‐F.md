@@ -51,6 +51,10 @@ D4) Find one entry, Find no entries
 ![](https://i.ibb.co/rmwzr5H/d2.png)
 
 **Section E: Commit Hisotry**
-
+![](https://i.ibb.co/J2JQHRB/commit1.png)
+![](https://i.ibb.co/6XTcVcf/Cmit2.png)
+![](https://i.ibb.co/QjMFmHr/cmit3.png)
+![](https://i.ibb.co/6NjMHcF/Cmit4.png)
+![](https://i.ibb.co/BTnBv8k/Cmit5.png)
 
 **Section F: Demonstrate Project**
