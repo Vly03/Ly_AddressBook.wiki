@@ -4,15 +4,15 @@ A1) State of System - All parts are functional including the 6 primary functions
 
 A2) List of Classes 
 
-      Load: O(n) - While() loop to visit each line of the text file once which is linear so O(n)
+Load: O(n) - While() loop to visit each line of the text file once which is linear so O(n)
 
-      Addition: O(1) - Uses no data structure, there is no loop at all and the prompt methods it calls also contain no loops.
+Addition: O(1) - Uses no data structure, there is no loop at all and the prompt methods it calls also contain no loops.
 
-      Remove: O(n) - An array list matchedIndex to hold the indicies that match the entries that the user wants to remove. One for loop to linearly search all of entriesList so O(n).
+Remove: O(n) - An array list matchedIndex to hold the indicies that match the entries that the user wants to remove. One for loop to linearly search all of entriesList so O(n).
 
-      Find: O(n) - One for loop to visit each entry of entriesList once, which is linear so O(n)
+Find: O(n) - One for loop to visit each entry of entriesList once, which is linear so O(n)
 
-      List: O(n log n) - The Java Collections.sort() method runs in O(n log n) as it uses merge sort to alphabetically sort the strings.  
+List: O(n log n) - The Java Collections.sort() method runs in O(n log n) as it uses merge sort to alphabetically sort the strings.  
 
 
 **Section B: JavaDoc URL**
