@@ -1,11 +1,15 @@
-Section A - Description
+# **Section A - Description**
 
-Section B: JavaDoc URL
+asd## 
 
-Section C: UML/Design
 
-Section D: Working Screenshots
 
-Section E: Commit Hisotry
+## **Section B: JavaDoc URL**
 
-Section F: Demonstrate Project
+### **Section C: UML/Design**
+
+#### **Section D: Working Screenshots**
+
+##### **Section E: Commit Hisotry**
+
+##### **Section F: Demonstrate Project**
